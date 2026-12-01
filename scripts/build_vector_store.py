@@ -1,14 +1,3 @@
-"""
-JanSahayak — Embeddings + Vector Store Builder
-------------------------------------------------
-Yeh script data/processed/{central, mp, rajasthan} ke saare JSON files
-padhta hai, unke text ko chunks me todta hai, embeddings banata hai
-(multilingual model se — Hindi aur English dono ke liye), aur ChromaDB
-me store karta hai taaki baad me semantic search ho sake.
-
-Chalane se pehle: ingest.py already chal chuka ho aur data/processed/
-me JSON files ban chuki hon.
-"""
 
 import os
 import json

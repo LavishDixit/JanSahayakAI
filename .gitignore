@@ -7,3 +7,5 @@ data/processed/
 data/labels.csv
 data/classifier_model.pkl
 data/classifier_vectorizer.pkl
+models/
+Screenshot*.png

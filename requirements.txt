@@ -1,7 +1,6 @@
 fastapi
 uvicorn
-sentence-transformers
-chromadb
+fastembed
 rank_bm25
 numpy
 google-generativeai
